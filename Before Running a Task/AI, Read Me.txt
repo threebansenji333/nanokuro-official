@@ -2051,3 +2051,42 @@ Changed files:
 - scenarios/kagami-no-saidan.html
 - 1st-nanokuro/hub.html
 ---
+---
+Date: 2026-11-28
+Task: GitHub Pagesへデプロイ（858019a）
+Changed files:
+- Before Running a Task/状況要約.md
+---
+---
+Date: 2026-12-18
+Task: プレビューサーバを起動
+Changed files:
+- （なし）
+---
+---
+Date: 2026-12-18
+Task: リポジトリ非公開と公開物の解析しにくさの方針を整理
+Changed files:
+- （なし）
+---
+---
+Date: 2026-12-18
+Task: 非公開リポジトリのままサイトを公開できるか説明
+Changed files:
+- （なし）
+---
+---
+Date: 2026-12-31
+Task: 個人譜面 8BLUE を保管庫に追加
+Changed files:
+- charts/8blue/8BLUE(IN Lv.14.0).zip
+- data/charts.json
+---
+---
+Date: 2026-12-31
+Task: 8BLUEのシェーダーをなしにし、合作のVerse Xを追加
+Changed files:
+- data/charts.json
+- charts/verse-x/Verse X(AT Lv.17.4).zip
+- charts/verse-x/Verse X(AT Lv.17.4)(No shader).zip
+---

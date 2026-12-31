@@ -320,6 +320,30 @@
           "downloadName": "覚醒(IN Lv.14.2)(NC)(No shader).zip"
         }
       ]
+    },
+    {
+      "id": "8blue",
+      "title": "8BLUE",
+      "composer": "ariiol & PIKASONIC",
+      "charter": "Nanokuro",
+      "difficulty": "IN Lv.14.0",
+      "keymode": "Phigros",
+      "status": "open",
+      "tags": [],
+      "youtubeChannel": "https://www.youtube.com/channel/UCu5CRiALcXxvmwDIqtr_cNw",
+      "detailHint": "譜面動画はこちらから",
+      "variants": [
+        {
+          "id": "in-140",
+          "label": "IN Lv.14.0",
+          "difficulty": "IN",
+          "constant": "14.0",
+          "shader": false,
+          "charter": "Nanokuro",
+          "file": "charts/8blue/8BLUE(IN Lv.14.0).zip",
+          "downloadName": "8BLUE(IN Lv.14.0).zip"
+        }
+      ]
     }
   ],
   "collab": [
@@ -686,6 +710,40 @@
           "charter": "Nanokuro , Chaos",
           "file": "charts/infinite-hyperdrive/INFINITE-HYPERDRIVE-IN-Lv14.9.pez",
           "downloadName": "INFINITE HYPERDRIVE(IN Lv.14.9).pez"
+        }
+      ]
+    },
+    {
+      "id": "verse-x",
+      "title": "Verse X",
+      "composer": "Yu_Asahina",
+      "charter": "MapleOS X^-9",
+      "difficulty": "AT Lv.17.4",
+      "keymode": "Phigros",
+      "status": "open",
+      "tags": ["collab"],
+      "youtubeChannel": "https://www.youtube.com/channel/UCu5CRiALcXxvmwDIqtr_cNw",
+      "detailHint": "譜面動画はこちらから",
+      "variants": [
+        {
+          "id": "at-174",
+          "label": "AT Lv.17.4",
+          "difficulty": "AT",
+          "constant": "17.4",
+          "shader": true,
+          "charter": "MapleOS X^-9",
+          "file": "charts/verse-x/Verse X(AT Lv.17.4).zip",
+          "downloadName": "Verse X(AT Lv.17.4).zip"
+        },
+        {
+          "id": "at-174-noshader",
+          "label": "AT Lv.17.4（No Shader）",
+          "difficulty": "AT",
+          "constant": "17.4",
+          "shader": false,
+          "charter": "MapleOS X^-9",
+          "file": "charts/verse-x/Verse X(AT Lv.17.4)(No shader).zip",
+          "downloadName": "Verse X(AT Lv.17.4)(No shader).zip"
         }
       ]
     }
